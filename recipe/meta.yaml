@@ -1,4 +1,4 @@
-{% set version = "0.5.0" %}
+{% set version = "0.6.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/echarts4r_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/echarts4r/echarts4r_{{ version }}.tar.gz
-  sha256: fcbe73189a13ab345994afb462334a3b11837843d1740f35205d7d1db7b2fbb2
+  sha256: ce50ca7d346969b99d4fae7db80cd8cf7e2f378a59f80d1760718928416d1f2c
 
 build:
   number: 0
